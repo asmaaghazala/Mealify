@@ -1,0 +1,364 @@
+.amatic-sc-regular {
+    font-family: "Amatic SC", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+  }
+  
+  .amatic-sc-bold {
+    font-family: "Amatic SC", sans-serif;
+    font-weight: 700;
+    font-style: normal;
+  }
+  
+body{
+    margin: 0px;
+    height: 5000px;
+    background-color: #eee;
+}
+.one{
+ background-color: #eee;
+  height: 100vh;
+  position: relative;
+}
+.one span{
+    color: red;
+}
+.navbar{
+    background-color: white;
+    padding: 10px;
+    position: fixed;
+    width: 100%;
+    z-index: 1000;
+  }
+.nav-text{
+    width: 30%;
+    float: left;
+margin-left: 50px;
+}
+ .nav-lest{
+    width: 40%;
+margin-right:150px ;
+display: flex;
+font-size: 20px;
+}
+.nav-lest ul li{
+    float: left;
+    list-style: none;
+    margin: 0px 15px;
+} 
+.claer-fix{
+    clear: both;
+} 
+.text{
+position: absolute;
+top: 250px;
+left: 80px;
+float: left;
+}
+.text h2{
+    font-family: "Amatic SC", sans-serif;
+}
+.buttons{
+    display: flex;
+}
+.button1 button{
+    padding: 15px 30px;
+    background-color: rgb(199, 62, 62);
+    margin-right: 40px;
+   border-top-right-radius: 15px;
+   border-bottom-left-radius: 15px;
+   border-bottom-right-radius: 15px;
+   border: 0px;
+}
+.button1 button a ,
+.button2 button a
+{
+    color:  white;
+    text-decoration: none;
+}
+.button2 button a{
+    color: black;
+    outline: 0;
+}
+.button2 button{
+    padding: 10px 25px;
+}
+.img{
+float: right;
+width:30%;
+/* margin-right: 400px; */
+margin-top: 100px;
+}
+.img img{
+    width: 90%;
+    transition: 2s;
+    margin-top: 80px;
+}
+.img:hover{
+    transform: rotate(260deg);
+}
+.two{
+   padding: 100px 100px;
+   background-color: white;
+}
+.text2{
+    text-align: center;
+}
+.img2{
+    width: 30%;
+    border-radius: 10%;
+    align-items: center;
+    text-align: center;
+    transition: 1s;
+    margin-left: 25px;
+}
+.img2:hover{
+    width: 33%;
+}
+.img2 img{
+    width: 100%;
+}
+.perant{
+    display: flex;
+}
+.three{
+    background-color:#eee;
+    position: relative;
+    padding: 100px 100px;
+}
+.three span{
+    color: red;
+}
+.text3{
+    text-align: center;
+}
+.img3{
+    display: flex;
+    justify-content: space-around;
+    width: 95%;
+}
+.img3 img{
+    width: 100%;
+    display: block;
+    margin-top: 20px;
+}
+.img3 .meal14 img{
+    display: block;
+    display: flex;
+}
+.meal1{ 
+   width: 400px;
+   position: relative;
+   overflow: hidden;
+}
+.meal1 img{
+    width: 100%;
+}
+.caption1{
+    background-color: black;
+    position: absolute;
+    top: 100%;
+    bottom: 0px;
+    right: 0px;
+    left: 0px;
+    color: white;
+    width: 100%;
+    height: 100%;
+    transition: all 1s;
+    text-align: center;
+}
+.meal1:hover .caption1{
+    background-color:transparent;
+    top: 0px;
+}
+.img3 .meal27 img{
+    display: block;
+    display: flex;
+    align-items: center;
+}
+.four{
+    margin: auto;
+    width: 80%;
+    transition: 2s ease;
+    background-color: white;
+}
+.text4{
+    text-align: center;
+}
+.four span{
+    color: red;
+}
+.text4 h2{
+    color: grey;
+}
+.map iframe{
+   width: 100%;
+}
+.full{
+    display: flex;
+    gap: 30px;
+    width: 100%;
+}
+.twobox1,
+.towbox2{
+    width: 50%;
+    height: 20%;
+}
+.icon1{
+    padding: 25px;
+    margin: 10px 10px;
+    background-color: #f5f5f5;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.icon1 img{
+    width: 50px;
+    margin: opx 10px opx 0px;
+    background-color: #ce1212;
+    border-radius: 50%;                       
+}
+.five .form{
+   width: 80%;
+   background-color: white;
+   margin: auto;
+}
+.form input{
+    width: 80%;
+    border:1px solid gainsboro;
+}
+.your input{
+    width: 48%;
+    height: 60px;
+    margin-left: 15px;
+    margin-top: 20px;
+}
+.subject input{
+    width: 98%;
+    height: 60px;
+    margin-left: 15px;
+    margin-top: 20px;
+}
+.message textarea{
+    width: 98%;
+    margin-left: 15px;
+    margin-top: 20px;
+    height: 150px;
+}
+.button5 button{
+    background-color: #ce1212;
+    width: 180px;
+    height: 50px;
+    border-radius: 40px;
+    border: 0;
+    /* margin-left: 500px; */
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: white;
+    font-size: 17px;
+}
+.button5{
+    text-align: center;
+}
+.xis{
+    background-color:rgb(27, 23, 23);
+    display: flex;
+    justify-content: space-between;
+    color: white;
+}
+.xis span{
+    color: red;
+}
+.section1{
+    width: 30%;
+    margin-top: 30px;
+    text-align: center;
+}
+.footer-info{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.section1 hr{
+    width: 70%;
+}
+.section1 h2{
+    font-weight: bold;
+}
+.section1 .p{
+    text-align: left;
+    width: 50%  ;
+    margin: auto;
+}
+.section1 img{
+    width: 40px;
+    border-radius: 50%;
+}
+.section2{
+    width: 40%;
+    margin-top: 30px;
+}
+.section2 .h3{
+    font-weight: bold;
+}
+.form2{
+    width:100%;
+    display: flex;
+}
+.form2 input{
+    width: 69%;
+    height: 40px;
+    margin-right: 5px;
+}
+.form2 button{
+    width: 27%;
+    height: 45px;
+    color: white;
+    background-color: #ce1212;
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.form2 button img{
+    width: 30px;
+}
+.Quick{
+    display: flex;
+    position: relative;
+}
+.div1{
+    position: absolute;
+    left:250px;
+}
+.div1 .perant{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.div2 .perant{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+.div1 h2:hover
+,.div2 h2:hover{
+    background-color: grey;
+    width: 300px;
+    transition: all 1s;
+}
+.Quick{
+    font-size: small;
+}
+.Quick img{
+    width: 30px;
+}
+.section3{
+    width: 30%;
+    margin-top: 30px;
+    margin-left: 20PX;
+}
+.section3 img{
+    background-color: #ce1212;
+    width: 30px;
+}
+
